@@ -1,0 +1,5 @@
+homepage: "https://coasting.app"
+documentation: "https://coasting.app/help/coasting/how-do-i-add-the-chat-widget-to-my-website"
+versions:
+  - sha: 8103172be4ee5db6054ce8d5081288c8b702ea56
+    changeNotes: Initial release.
